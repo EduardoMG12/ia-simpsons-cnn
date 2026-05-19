@@ -44,3 +44,4 @@ Thumbs.db
 *.odt
 *.docx
 *.pdf
+!trabalho_artigo.pdf
