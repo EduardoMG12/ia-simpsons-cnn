@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.env
+
+# PDM
+.pdm-python
+.pdm.toml
+
+# Modelos treinados (arquivos grandes)
+*.keras
+*.h5
+*.pb
+*.ckpt
+
+# Outputs do treinamento
+grafico_desempenho.png
+matriz_confusao.png
+modelo_simpsons.keras
+melhor_modelo.keras
+
+# Dataset de imagens (muito grande para git)
+simpsons/
+*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Office documents (keep Markdown as source)
+*.odt
+*.docx
+*.pdf

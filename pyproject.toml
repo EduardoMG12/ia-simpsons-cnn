@@ -1,0 +1,15 @@
+[project]
+name = "work_machine_learing"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "EduardoMG12", email = "charles.eduardo.mello.guimaraes@hotmail.com"},
+]
+dependencies = ["opencv-python-headless>=4.13.0.92", "tensorflow-cpu>=2.21.0", "numpy>=2.4.5", "matplotlib>=3.10.9", "scikit-learn>=1.8.0", "seaborn>=0.13.2"]
+requires-python = "==3.11.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
